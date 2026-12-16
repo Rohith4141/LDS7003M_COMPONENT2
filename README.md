@@ -60,4 +60,4 @@ NOTEBOOK SECTIONS
 
 TEAM MEMBERS
 ------------------------------------------------------------------------
-Akshay Kumar, Rohith, Shivareddy, Aksh Uday
+Akshay Kumar, Rohith Pasumarthi, Shiva Peri  reddy challa, AkashUday mittapalli
